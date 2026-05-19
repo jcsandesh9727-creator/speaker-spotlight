@@ -4,4 +4,4 @@ A simple speaker spotlight card built with HTML and CSS.
 
 ## Live URL
 
-https://your-project-name.vercel.app
+https://speaker-spotlight-neon-tau.vercel.app
